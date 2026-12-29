@@ -456,6 +456,7 @@
     <a href="{{ routes.root_url }}" class="bb-product__footer-brand">{{ section.settings.brand_name | escape }}</a>
     <span>{{ section.settings.footer_tagline | escape }}</span>
     <a href="{{ routes.root_url }}">Back to collection <span aria-hidden="true">→</span></a>
+    {% render 'site-credit' %}
   </footer>
 </section>
 

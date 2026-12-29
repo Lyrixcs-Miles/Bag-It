@@ -30,6 +30,7 @@
   <div class="bb-cart-footer__bottom">
     <a class="bb-cart-footer__brand" href="{{ routes.root_url }}">{{ section.settings.brand_name | escape }}</a>
     <span class="bb-cart-footer__copyright">&copy; {{ 'now' | date: '%Y' }}, {{ shop.name | escape }}. Powered by Shopify.</span>
+    {% render 'site-credit' %}
     <div class="bb-cart-footer__links">
       {%- if shop.policies.privacy_policy != blank -%}
         <a href="{{ shop.policies.privacy_policy.url }}">{{ shop.policies.privacy_policy.title | escape }}</a>
